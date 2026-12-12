@@ -4,16 +4,7 @@
 
 I build product experiences and the systems that keep them working.
 
-I have more than seven years of software engineering experience across AI platforms, fintech, banking, telecommunications and enterprise software. I work mostly in TypeScript, React and Node.js. I like owning a change from an unclear requirement through design, testing and release, and staying with it after it reaches production.
-
-**Recent work**
-
-- **Kabori, an AI-powered software engineering platform** (Megatherium GmbH, 2026): repository integrations and organisation-level credential handling with tenant isolation, secure password recovery and transactional email, developer onboarding, and real-time (SSE) resilience.
-- **Enterprise telecom** (2025–26): change requests and production fixes in a European operator's order-management and CRM/BSS systems, plus the Playwright test automation for seven CRM modules.
-- **Banking and fintech** (2021–25): a USSD banking proof of concept, UAT and release validation with business stakeholders, and a Y Combinator–backed neobank's mobile onboarding and security flows.
-- **ChatSasa**: frontend architecture and real-time messaging. Later I published its React SDK ([`chatsasa-react-sdk`](https://www.npmjs.com/package/chatsasa-react-sdk)) and built web features for its OpenAI-backed assistants.
-
-Most of my professional work lives in private company repositories. My [portfolio](https://siffersari.github.io) explains it through case studies, without exposing client code.
+I have more than seven years of software engineering experience across AI platforms, fintech, banking, telecommunications, and enterprise software. I work mostly in TypeScript, React and Node.js. I like owning a change from an unclear requirement through design, testing and release, and staying with it after it reaches production.
 
 **Certifications** (Anthropic, verified on Credly)
 
